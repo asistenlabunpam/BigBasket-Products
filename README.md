@@ -16,7 +16,7 @@ Program ini melakukan 2 tugas utama:
 
 - Nama Dataset: BigBasket Products Dataset
 - Penulis / Author Asli: Surakshith / BigBasket
-- URL Sumber Asli: https://www.kaggle.com/datasets/surakshith/bigbasket-products
+- URL Sumber Asli: [https://www.kaggle.com/datasets/surakshith/bigbasket-products](https://www.kaggle.com/datasets/chinmayshanbhag/big-basket-products)
 
 ---
 
